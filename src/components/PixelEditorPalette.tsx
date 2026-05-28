@@ -45,7 +45,12 @@ export default function PixelEditorPalette({
                 Palette ({palette.length})
             </p>
 
-            <div className={`grid gap-1`} style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
+            <div
+                className={`grid gap-1`}
+                style={{
+                    gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`,
+                }}
+            >
                 {palette.map((color, i) => {
                     const [r, g, b] = color;
                     const isActive = i === activeIndex;
